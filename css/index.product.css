@@ -1,0 +1,15 @@
+.products {
+  padding: 5px;
+
+  .products__list {
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .products__item {
+      border: 1px solid var(--border-color);
+      padding: 5px;
+    }
+  }
+}
